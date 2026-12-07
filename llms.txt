@@ -25,6 +25,7 @@ MESA's software is a set of MCP servers: for scientific data, connect to them (t
 ## Training
 
 - [MESA Trainings](https://idss-mesa.github.io/okf/concepts/trainings.md): MESA Trainings: short, single-task tutorials for the MESA Portal at mesa.cyverse.org and its apps, written for training participants and for anyone using MESA. Canonical: https://idss-mesa.github.io/trainings/ (draft)
+- [Agentic AI Workshop, January 8, 2027](https://idss-mesa.github.io/okf/concepts/ai-workshop-01-27.md): The Agentic AI Workshop: a virtual, three-hour workshop on Zoom on Friday, January 8, 2027, 9:00 a.m. to 12:00 p.m. Mountain Time, on AI prompt engineering and agentic workflows, with registration through a Microsoft Form. Canonical: https://idss-mesa.github.io/AI-Workshop-01-27/
 
 ## Software
 

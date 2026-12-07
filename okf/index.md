@@ -36,6 +36,7 @@ crawlers under <https://idss-mesa.github.io/robots.txt>. The agent guide is
 
 # Training
 * [MESA Trainings](concepts/trainings.md) - MESA Trainings: short, single-task tutorials for the MESA Portal at mesa.cyverse.org and its apps, written for training participants and for anyone using MESA
+* [Agentic AI Workshop, January 8, 2027](concepts/ai-workshop-01-27.md) - The Agentic AI Workshop: a virtual, three-hour workshop on Zoom on Friday, January 8, 2027, 9:00 a.m. to 12:00 p.m. Mountain Time, on AI prompt engineering and agentic workflows, with registration through a Microsoft Form
 
 # Software
 * [mesa-mcp](concepts/mesa-mcp.md) - MCP server bridging the CyVerse Data Store (iRODS) with OBO/OLS ontology AVU tools, DataCite metadata, and DuckLake metadata history
