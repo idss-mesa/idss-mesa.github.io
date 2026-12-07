@@ -46,6 +46,7 @@ PAGES = {
     "news.html": "concepts/news.md",
     "hiring.html": "concepts/hiring.md",
     "about/ai-agents/index.html": "concepts/ai-agents.md",
+    "AI-Workshop-01-27/index.html": "concepts/ai-workshop-01-27.md",
 }
 # Twins also copied next to their page, where page URL + index.md serves them.
 MIRRORS = {"concepts/ai-agents.md": "about/ai-agents/index.md"}

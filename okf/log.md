@@ -1,5 +1,8 @@
 # Bundle Update Log
 
+## 2026-12-07
+* **Creation**: Added [Agentic AI Workshop, January 8, 2027](concepts/ai-workshop-01-27.md), the event page at <https://idss-mesa.github.io/AI-Workshop-01-27/>: a virtual, three-hour Zoom workshop on AI prompt engineering and agentic workflows, with registration through a Microsoft Form. The twin goes stale the day after the workshop.
+* **Update**: Every page's **Trainings** menu links the workshop page; [For AI agents](concepts/ai-agents.md) and its page list the new page and its twin.
 ## 2026-11-24
 * **Update**: [mesa-mcp](concepts/mesa-mcp.md) and [neon-ducklake](concepts/neon-ducklake.md) link their new documentation sub-sites (`/mesa-mcp/` and `/neon-ducklake/`), which are listed in `subsites.yml`; the mesa-mcp concept was rewritten with `sources` and a summary of its tools.
 * **Creation**: Added [ameriflux-mcp](concepts/ameriflux-mcp.md), [edi-mcp](concepts/edi-mcp.md), [mesa-anyjev](concepts/mesa-anyjev.md), and [mesa-clm](concepts/mesa-clm.md). Each already published its own OKF bundle under this origin, but nothing here linked to it, so an agent starting at `llms.txt` could not reach it.
