@@ -1,5 +1,7 @@
 # Bundle Update Log
 
+## 2026-12-08
+* **Update**: [Agentic AI Workshop, January 8, 2027](concepts/ai-workshop-01-27.md) gains an "Add to your calendar" section (`#calendar`) with Google Calendar and Outlook Calendar buttons, which the registration form's thank-you message links to. The calendar events point registrants to the Zoom link in their registration confirmation instead of carrying it.
 ## 2026-12-07
 * **Creation**: Added [Agentic AI Workshop, January 8, 2027](concepts/ai-workshop-01-27.md), the event page at <https://idss-mesa.github.io/AI-Workshop-01-27/>: a virtual, three-hour Zoom workshop on AI prompt engineering and agentic workflows, with registration through a Microsoft Form. The twin goes stale the day after the workshop.
 * **Update**: Every page's **Trainings** menu links the workshop page; [For AI agents](concepts/ai-agents.md) and its page list the new page and its twin.

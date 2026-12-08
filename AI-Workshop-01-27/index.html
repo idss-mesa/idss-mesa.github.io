@@ -27,7 +27,7 @@
 <meta name="okf:type" content="Webpage" />
 <meta name="okf:status" content="stable" />
 <meta name="okf:trust-tier" content="unverified" />
-<meta name="okf:generated-at" content="2026-12-07T00:00:00Z" />
+<meta name="okf:generated-at" content="2026-12-08T00:00:00Z" />
 <meta name="okf:generated-by" content="claude/opus-5.5" />
 <meta name="okf:stale-after" content="2027-01-09T00:00:00Z" />
 <!-- okf:end -->
@@ -94,6 +94,15 @@ body { margin: 0; text-wrap: pretty; }
   font-size: 15.5px; line-height: var(--leading); letter-spacing: 0;
   color: color-mix(in srgb, var(--color-text) 78%, transparent); }
 .nowrap { white-space: nowrap; }
+
+/* — calendar: two buttons for people who have registered — */
+.cal { padding: calc(2.5 * var(--leading)) 0; scroll-margin-top: var(--leading); }
+.cal-title { font-family: var(--font-heading); font-weight: var(--font-heading-weight);
+  font-size: clamp(26px, 3vw, 38px); line-height: calc(1.5 * var(--leading));
+  letter-spacing: -0.015em; margin: 0; }
+.cal .note { font-size: 15.5px; line-height: var(--leading); max-width: var(--measure);
+  color: color-mix(in srgb, var(--color-text) 78%, transparent); margin: var(--half) 0 0; }
+.cal .row { display: flex; gap: var(--space-3); flex-wrap: wrap; margin-top: calc(1.5 * var(--leading)); }
 
 /* — topics: the site's ruled list of numbered rows — */
 .topics { padding: calc(2.5 * var(--leading)) 0 calc(3.5 * var(--leading)); }
@@ -193,6 +202,18 @@ footer a:hover { color: var(--color-accent-600); }
 
   <hr class="rule2" />
 
+  <section class="cal" id="calendar" aria-label="Add the workshop to your calendar">
+    <span class="kicker">Add to your calendar</span>
+    <h2 class="cal-title">Registered? Save the date.</h2>
+    <p class="note">Adds Friday, January 8, 2027, 9:00 a.m. to 12:00 p.m. Mountain Time to your calendar. Join with the Zoom link from your registration confirmation.</p>
+    <div class="row">
+      <a class="btn btn-primary" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Agentic%20AI%20Workshop&amp;dates=20270108T160000Z/20270108T190000Z&amp;details=Online%20via%20Zoom.%20Use%20the%20Zoom%20link%20from%20your%20registration%20confirmation.&amp;location=Zoom">Add to Google Calendar</a>
+      <a class="btn btn-secondary" href="https://outlook.office.com/calendar/0/deeplink/compose?subject=Agentic%20AI%20Workshop&amp;startdt=2027-01-08T16:00:00Z&amp;enddt=2027-01-08T19:00:00Z&amp;body=Online%20via%20Zoom.%20Use%20the%20Zoom%20link%20from%20your%20registration%20confirmation.&amp;location=Zoom">Add to Outlook Calendar</a>
+    </div>
+  </section>
+
+  <hr class="rule2" />
+
   <section class="topics" id="topics">
     <span class="kicker">Topics may include</span>
     <ol>
@@ -212,8 +233,8 @@ footer a:hover { color: var(--color-accent-600); }
     <p>Fill in one short form to register. The Zoom link is sent to you when you register.</p>
     <div class="row">
       <a class="btn btn-solid" href="https://forms.cloud.microsoft/r/h44aKu4BDE">Register now</a>
-      <a class="btn btn-ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Agentic%20AI%20Workshop&amp;dates=20270108T160000Z/20270108T190000Z&amp;details=Online%20via%20Zoom.%20The%20Zoom%20link%20is%20sent%20to%20you%20when%20you%20register.&amp;location=Zoom">Add to Google Calendar</a>
-      <a class="btn btn-ghost" href="https://outlook.office.com/calendar/0/deeplink/compose?subject=Agentic%20AI%20Workshop&amp;startdt=2027-01-08T16:00:00Z&amp;enddt=2027-01-08T19:00:00Z&amp;body=Online%20via%20Zoom.%20The%20Zoom%20link%20is%20sent%20to%20you%20when%20you%20register.&amp;location=Zoom">Add to Outlook Calendar</a>
+      <a class="btn btn-ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Agentic%20AI%20Workshop&amp;dates=20270108T160000Z/20270108T190000Z&amp;details=Online%20via%20Zoom.%20Use%20the%20Zoom%20link%20from%20your%20registration%20confirmation.&amp;location=Zoom">Add to Google Calendar</a>
+      <a class="btn btn-ghost" href="https://outlook.office.com/calendar/0/deeplink/compose?subject=Agentic%20AI%20Workshop&amp;startdt=2027-01-08T16:00:00Z&amp;enddt=2027-01-08T19:00:00Z&amp;body=Online%20via%20Zoom.%20Use%20the%20Zoom%20link%20from%20your%20registration%20confirmation.&amp;location=Zoom">Add to Outlook Calendar</a>
     </div>
   </div>
 </section>
